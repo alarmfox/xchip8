@@ -17,7 +17,8 @@ Popular ROMs can be downloaded from [here](https://github.com/kripod/chip8-roms)
 Build with:
 
 ```sh
-make DEBUG=1|0 # include debug symbols and prints instruction steps
+# include debug symbols and prints instruction steps
+make DEBUG=1|0
 ```
 
 ## Test

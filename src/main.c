@@ -111,138 +111,71 @@ static void run_until_exit(SDL_Window *w, struct xchip8 *c) {
         break;
       case SDL_KEYDOWN:
         switch(event.key.keysym.scancode) {
-          case SDL_SCANCODE_1:
-            c->keypad[XCHIP8_KEY_1] = 1;
-            printf("pressed 1\n");
-            break;
-          case SDL_SCANCODE_2:
-            c->keypad[XCHIP8_KEY_2] = 1;
-            break;
-          case SDL_SCANCODE_3:
-            c->keypad[XCHIP8_KEY_3] = 1;
-            break;
-          case SDL_SCANCODE_4:
-            c->keypad[XCHIP8_KEY_4] = 1;
-            break;
-
-          case SDL_SCANCODE_Q:
-            c->keypad[XCHIP8_KEY_Q] = 1;
-            break;
-          case SDL_SCANCODE_UP:
-          case SDL_SCANCODE_W:
-            c->keypad[XCHIP8_KEY_W] = 1;
-            break;
-          case SDL_SCANCODE_E:
-            c->keypad[XCHIP8_KEY_E] = 1;
-            break;
-          case SDL_SCANCODE_R:
-            c->keypad[XCHIP8_KEY_R] = 1;
-            break;
+          case SDL_SCANCODE_1: c->keypad[XCHIP8_KEY_1] = 1; break;
+          case SDL_SCANCODE_2: c->keypad[XCHIP8_KEY_2] = 1; break;
+          case SDL_SCANCODE_3: c->keypad[XCHIP8_KEY_3] = 1; break;
+          case SDL_SCANCODE_4: c->keypad[XCHIP8_KEY_4] = 1; break;
 
           case SDL_SCANCODE_LEFT:
-          case SDL_SCANCODE_A:
-            c->keypad[XCHIP8_KEY_A] = 1;
-            break;
-          case SDL_SCANCODE_DOWN:
-          case SDL_SCANCODE_S:
-            c->keypad[XCHIP8_KEY_S] = 1;
-            break;
+          case SDL_SCANCODE_Q: c->keypad[XCHIP8_KEY_Q] = 1; break;
+          case SDL_SCANCODE_UP:
+          case SDL_SCANCODE_W: c->keypad[XCHIP8_KEY_W] = 1; break;
           case SDL_SCANCODE_RIGHT:
-          case SDL_SCANCODE_D:
-            c->keypad[XCHIP8_KEY_D] = 1;
-            break;
-          case SDL_SCANCODE_F:
-            c->keypad[XCHIP8_KEY_F] = 1;
-            break;
+          case SDL_SCANCODE_E: c->keypad[XCHIP8_KEY_E] = 1; break;
+          case SDL_SCANCODE_R: c->keypad[XCHIP8_KEY_R] = 1; break;
 
-          case SDL_SCANCODE_Z:
-            c->keypad[XCHIP8_KEY_Z] = 1;
-            break;
-          case SDL_SCANCODE_X:
-            c->keypad[XCHIP8_KEY_X] = 1;
-            break;
-          case SDL_SCANCODE_C:
-            c->keypad[XCHIP8_KEY_C] = 1;
-            break;
-          case SDL_SCANCODE_V:
-            c->keypad[XCHIP8_KEY_V] = 1;
-            break;
+          case SDL_SCANCODE_A: c->keypad[XCHIP8_KEY_A] = 1; break;
+          case SDL_SCANCODE_DOWN:
+          case SDL_SCANCODE_S: c->keypad[XCHIP8_KEY_S] = 1; break;
+          case SDL_SCANCODE_D: c->keypad[XCHIP8_KEY_D] = 1; break;
+          case SDL_SCANCODE_F: c->keypad[XCHIP8_KEY_F] = 1; break;
+
+          case SDL_SCANCODE_Z: c->keypad[XCHIP8_KEY_Z] = 1; break;
+          case SDL_SCANCODE_X: c->keypad[XCHIP8_KEY_X] = 1; break;
+          case SDL_SCANCODE_C: c->keypad[XCHIP8_KEY_C] = 1; break;
+          case SDL_SCANCODE_V: c->keypad[XCHIP8_KEY_V] = 1; break;
           default:
             break;
         }
         break;
       case SDL_KEYUP:
         switch(event.key.keysym.scancode) {
-          case SDL_SCANCODE_1:
-            c->keypad[XCHIP8_KEY_1] = 0;
-            printf("released 1\n");
-            break;
-          case SDL_SCANCODE_2:
-            c->keypad[XCHIP8_KEY_2] = 0;
-            break;
-          case SDL_SCANCODE_3:
-            c->keypad[XCHIP8_KEY_3] = 0;
-            break;
-          case SDL_SCANCODE_4:
-            c->keypad[XCHIP8_KEY_4] = 0;
-            break;
-
-          case SDL_SCANCODE_Q:
-            c->keypad[XCHIP8_KEY_Q] = 0;
-            break;
-          case SDL_SCANCODE_UP:
-          case SDL_SCANCODE_W:
-            c->keypad[XCHIP8_KEY_W] = 0;
-            break;
-          case SDL_SCANCODE_E:
-            c->keypad[XCHIP8_KEY_E] = 0;
-            break;
-          case SDL_SCANCODE_R:
-            c->keypad[XCHIP8_KEY_R] = 0;
-            break;
+          case SDL_SCANCODE_1: c->keypad[XCHIP8_KEY_1] = 0; break;
+          case SDL_SCANCODE_2: c->keypad[XCHIP8_KEY_2] = 0; break;
+          case SDL_SCANCODE_3: c->keypad[XCHIP8_KEY_3] = 0; break;
+          case SDL_SCANCODE_4: c->keypad[XCHIP8_KEY_4] = 0; break;
 
           case SDL_SCANCODE_LEFT:
-          case SDL_SCANCODE_A:
-            c->keypad[XCHIP8_KEY_A] = 0;
-            break;
-          case SDL_SCANCODE_DOWN:
-          case SDL_SCANCODE_S:
-            c->keypad[XCHIP8_KEY_S] = 0;
-            break;
+          case SDL_SCANCODE_Q: c->keypad[XCHIP8_KEY_Q] = 0; break;
+          case SDL_SCANCODE_UP:
+          case SDL_SCANCODE_W: c->keypad[XCHIP8_KEY_W] = 0; break;
           case SDL_SCANCODE_RIGHT:
-          case SDL_SCANCODE_D:
-            c->keypad[XCHIP8_KEY_D] = 0;
-            break;
-          case SDL_SCANCODE_F:
-            c->keypad[XCHIP8_KEY_F] = 0;
-            break;
+          case SDL_SCANCODE_E: c->keypad[XCHIP8_KEY_E] = 0; break;
+          case SDL_SCANCODE_R: c->keypad[XCHIP8_KEY_R] = 0; break;
 
-          case SDL_SCANCODE_Z:
-            c->keypad[XCHIP8_KEY_Z] = 0;
-            break;
-          case SDL_SCANCODE_X:
-            c->keypad[XCHIP8_KEY_X] = 0;
-            break;
-          case SDL_SCANCODE_C:
-            c->keypad[XCHIP8_KEY_C] = 0;
-            break;
-          case SDL_SCANCODE_V:
-            c->keypad[XCHIP8_KEY_V] = 0;
-            break;
+          case SDL_SCANCODE_A: c->keypad[XCHIP8_KEY_A] = 0; break;
+          case SDL_SCANCODE_DOWN:
+          case SDL_SCANCODE_S: c->keypad[XCHIP8_KEY_S] = 0; break;
+          case SDL_SCANCODE_D: c->keypad[XCHIP8_KEY_D] = 0; break;
+          case SDL_SCANCODE_F: c->keypad[XCHIP8_KEY_F] = 0; break;
+
+          case SDL_SCANCODE_Z: c->keypad[XCHIP8_KEY_Z] = 0; break;
+          case SDL_SCANCODE_X: c->keypad[XCHIP8_KEY_X] = 0; break;
+          case SDL_SCANCODE_C: c->keypad[XCHIP8_KEY_C] = 0; break;
+          case SDL_SCANCODE_V: c->keypad[XCHIP8_KEY_V] = 0; break;
 
           case SDL_SCANCODE_ESCAPE:
             g_running = 0;
             break;
           default:
-            printf("Unhandled\n");
             break;
         }
         break;
       }
     }
 
-    /* We are running at ~60 Hz. Execute 10 instructions -> we run at 600 Hz*/
-    for (uint8_t i = 0; i < 10; ++i) {
+    /* We are running at ~60 Hz. We want to have at least 700 IPS */
+    for (size_t i = 0; i < 15; ++i) {
       xchip8_emulate_cycle(c);
     }
 
@@ -276,7 +209,7 @@ static void run_until_exit(SDL_Window *w, struct xchip8 *c) {
     SDL_Delay(16);
   }
 
-  /* */
+  /* Free resources */
   SDL_DestroyRenderer(renderer);
   SDL_DestroyWindow(w);
   SDL_Quit();

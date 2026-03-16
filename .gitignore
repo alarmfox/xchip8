@@ -1,0 +1,12 @@
+*.o
+
+/*
+!.gitignore
+!/src
+!/Makefile
+!/test
+!/roms
+!/README
+/test/*
+!/test.*
+
