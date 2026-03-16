@@ -1,6 +1,7 @@
 # xchip8
 
 My implementation of the historical [Chip-8 intepreted programming language](https://en.wikipedia.org/wiki/CHIP-8) for fun and **not** profit.
+![Screen.png](./screen.png)
 
 ## Usage
 
