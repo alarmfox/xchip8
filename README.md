@@ -1,6 +1,6 @@
 # xchip8
 
-My implementation of the historical Chip8 processor for fun and **not** profit.
+My implementation of the historical [Chip-8 intepreted programming language](https://en.wikipedia.org/wiki/CHIP-8) for fun and **not** profit.
 
 ## Usage
 
@@ -9,6 +9,8 @@ Simply run the program with the ROM to load:
 ```sh
 ./xchip8 <ROM>
 ```
+
+Popular ROMs can be downloaded from [here](https://github.com/kripod/chip8-roms).
 
 ## Building
 
@@ -21,6 +23,10 @@ make DEBUG=1|0 # include debug symbols and prints instruction steps
 ## Test
 There is just one test for now, but you can run all available tests with:
 
-```sh
+```
 make test
 ```
+
+## References
+
+The implementation followed this reference: http://devernay.free.fr/hacks/chip8/C8TECH10.HTM
