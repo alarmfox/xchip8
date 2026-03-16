@@ -6,7 +6,4 @@
 !/Makefile
 !/test
 !/roms
-!/README
-/test/*
-!/test.*
-
+!/README.md
