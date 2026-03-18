@@ -215,11 +215,25 @@ static void run_until_exit(SDL_Window *w, struct xchip8 *c) {
   SDL_Quit();
 }
 
+/* Command dispatch table */
+struct command {
+  const char *name;
+  int (*func)(int argc, char **argv);
+  void (*help)(void);
+  const char *brief;
+};
+
+static const struct command commands[] = {
+  { "help", 0, 0, "Scan files for malware signatures" },
+  { NULL, NULL, NULL, NULL }
+};
+
 int main(int argc, char *argv[]) {
   if(argc != 2) {
     fprintf(stderr, "Usage: ./%s <rom>\n", argv[0]);
     return 1;
   }
+
   int ret;
   struct xchip8 c;
 
