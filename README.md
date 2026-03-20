@@ -32,3 +32,10 @@ make test
 ## References
 
 The implementation followed this reference: http://devernay.free.fr/hacks/chip8/C8TECH10.HTM
+
+## Development setup
+Generate a `compile_commands.json` using [Bear]("https://github.com/rizsotto/Bear"):
+
+```sh
+bear -- make
+```
