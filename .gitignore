@@ -1,11 +1,5 @@
-
-/*
-!.gitignore
-!/src
-!/Makefile
-!/test
-!/roms
-!/README.md
-!/screen.png
-
 *.o
+xchip8
+.cache
+compile_commands.json
+roms/
